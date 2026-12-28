@@ -3,6 +3,7 @@
 
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
+  id: "7724037609869312015"
   name: "地牢猎手"
   slogan: "Moss 式第三人称 VR 地牢寻宝：挥剑、翻滚、开宝箱，带着宝藏活着走出去"
   description: |
